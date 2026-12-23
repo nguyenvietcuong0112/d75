@@ -83,7 +83,7 @@
 
                         <TextView
                             android:layout_width="19dp"
-                            android:layout_height="9dp"
+                            android:layout_height="15dp"
                             android:layout_gravity="bottom"
                             android:layout_marginLeft="5dip"
                             android:background="@drawable/bg_ad_badge"

@@ -41,7 +41,7 @@ dependencyResolutionManagement {
             url = uri("https://maven.pkg.github.com/cscappstudio/csc_ads_lib")
             credentials {
                 username = "csccuongnv"
-                password = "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"
+                password = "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"
             }
         }
     }
